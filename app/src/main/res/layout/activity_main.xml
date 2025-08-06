@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_dana_app"
+    tools:context=".MainActivity">
+
+    <!-- Titulo atractivo en la pantalla principal -->
+
+    <!-- Botón para ver zonas afectadas -->
+    <Button
+        android:id="@+id/buttonAffected"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Ver Zonas Afectadas"
+        android:textColor="@android:color/white"
+        android:background="@android:color/holo_blue_light"
+
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Botón para ver ayuda para los afectados -->
+    <Button
+        android:id="@+id/buttonAffectedHelp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Ayuda para los Afectados"
+        android:background="@android:color/holo_blue_light"
+
+        android:textColor="@android:color/white"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/buttonAffected"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Botón para voluntarios -->
+    <Button
+        android:id="@+id/buttonVolunteer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Voluntarios"
+        android:textColor="@android:color/white"
+        android:background="@android:color/holo_blue_light"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/buttonAffectedHelp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/buttonLinks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Acceso a Enlaces"
+        android:textColor="@android:color/white"
+        android:background="@android:color/holo_blue_light"
+        app:layout_constraintTop_toBottomOf="@id/buttonVolunteer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
